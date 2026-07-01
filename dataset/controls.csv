@@ -1,0 +1,51 @@
+control_id,pillar,control_name,description,maturity_level_required,cisa_reference
+CTL-001,Identity,Multi-factor Authentication,Enforce MFA for all user access,2,ZT-ID-01
+CTL-002,Identity,Phishing-Resistant MFA,Implement FIDO2/WebAuthn for privileged accounts,4,ZT-ID-02
+CTL-003,Identity,Identity Governance,Centralised identity lifecycle management,3,ZT-ID-03
+CTL-004,Identity,Privileged Access Management,Just-in-time PAM for admin accounts,3,ZT-ID-04
+CTL-005,Identity,Continuous Identity Validation,Real-time risk-based authentication decisions,5,ZT-ID-05
+CTL-006,Identity,Passwordless Authentication,Eliminate passwords for standard users,4,ZT-ID-06
+CTL-007,Identity,Federated Identity,Cross-org identity federation with SAML/OIDC,3,ZT-ID-07
+CTL-008,Identity,Identity Threat Detection,Behavioural analytics on identity events,4,ZT-ID-08
+CTL-009,Identity,Service Account Management,Automated rotation and monitoring of service creds,3,ZT-ID-09
+CTL-010,Identity,Identity Inventory,Complete inventory of all identities and attributes,2,ZT-ID-10
+CTL-011,Devices,Device Inventory,Maintain real-time asset inventory,2,ZT-DEV-01
+CTL-012,Devices,Endpoint Detection & Response,Deploy EDR on all managed endpoints,3,ZT-DEV-02
+CTL-013,Devices,Device Health Attestation,Continuous device posture assessment,4,ZT-DEV-03
+CTL-014,Devices,Patch Management,Automated vulnerability patching within SLA,2,ZT-DEV-04
+CTL-015,Devices,Device Compliance Enforcement,Block non-compliant devices from resources,3,ZT-DEV-05
+CTL-016,Devices,IoT Security Controls,Segment and monitor unmanaged IoT devices,4,ZT-DEV-06
+CTL-017,Devices,Mobile Device Management,Enforce MDM policies on all mobile endpoints,3,ZT-DEV-07
+CTL-018,Devices,Hardware Root of Trust,TPM-based boot integrity verification,5,ZT-DEV-08
+CTL-019,Devices,BYOD Controls,Containerised access for personal devices,3,ZT-DEV-09
+CTL-020,Devices,Firmware Security,Automated firmware vulnerability scanning,4,ZT-DEV-10
+CTL-021,Networks,Micro-Segmentation,Granular east-west traffic segmentation,4,ZT-NET-01
+CTL-022,Networks,Encrypted Traffic,Enforce TLS 1.3 for all internal traffic,3,ZT-NET-02
+CTL-023,Networks,DNS Security,Protective DNS with threat intelligence feeds,2,ZT-NET-03
+CTL-024,Networks,Software-Defined Perimeter,Implement SDP/ZTNA for remote access,4,ZT-NET-04
+CTL-025,Networks,Network Traffic Analysis,ML-based anomaly detection on traffic flows,5,ZT-NET-05
+CTL-026,Networks,DDoS Protection,Multi-layer DDoS mitigation,2,ZT-NET-06
+CTL-027,Networks,Network Access Control,802.1X port-based authentication,3,ZT-NET-07
+CTL-028,Networks,Secure DNS Resolution,DoH/DoT for all DNS queries,3,ZT-NET-08
+CTL-029,Networks,East-West Firewall,Internal traffic filtering between zones,3,ZT-NET-09
+CTL-030,Networks,Network Inventory,Automated discovery and mapping of all network assets,2,ZT-NET-10
+CTL-031,Applications,Application Inventory,Complete catalogue of sanctioned applications,2,ZT-APP-01
+CTL-032,Applications,SAST/DAST Integration,Automated security testing in CI/CD,3,ZT-APP-02
+CTL-033,Applications,API Security Gateway,Centralised API authentication and rate limiting,3,ZT-APP-03
+CTL-034,Applications,Software Bill of Materials,Maintain SBOM for all deployed applications,4,ZT-APP-04
+CTL-035,Applications,Runtime Application Protection,RASP for critical business applications,5,ZT-APP-05
+CTL-036,Applications,Secure SDLC,Security gates at every phase of development,3,ZT-APP-06
+CTL-037,Applications,WAF Deployment,Web application firewall for internet-facing apps,2,ZT-APP-07
+CTL-038,Applications,Container Security,Image scanning and runtime protection for containers,4,ZT-APP-08
+CTL-039,Applications,Shadow IT Detection,Discovery and risk assessment of unsanctioned apps,3,ZT-APP-09
+CTL-040,Applications,Application Access Control,Context-aware per-app access decisions,4,ZT-APP-10
+CTL-041,Data,Data Classification,Automated data discovery and labelling,3,ZT-DATA-01
+CTL-042,Data,Encryption at Rest,AES-256 encryption for all stored data,2,ZT-DATA-02
+CTL-043,Data,Encryption in Transit,TLS for all data movement,2,ZT-DATA-03
+CTL-044,Data,Data Loss Prevention,DLP controls at egress points,3,ZT-DATA-04
+CTL-045,Data,Data Access Governance,Attribute-based access control for data stores,4,ZT-DATA-05
+CTL-046,Data,Backup & Recovery,Immutable backups with tested recovery procedures,3,ZT-DATA-06
+CTL-047,Data,Data Lifecycle Management,Automated retention and destruction policies,3,ZT-DATA-07
+CTL-048,Data,Rights Management,IRM/DRM for sensitive documents,4,ZT-DATA-08
+CTL-049,Data,Data Integrity Monitoring,Hash-based integrity verification for critical data,4,ZT-DATA-09
+CTL-050,Data,Privacy Controls,Automated PII detection and anonymisation,5,ZT-DATA-10
